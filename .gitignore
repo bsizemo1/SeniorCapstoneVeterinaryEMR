@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Backend (Maven build output)
+backend/target/
+
+# Frontend (Node/CRA build output)
+frontend/node_modules/
+frontend/build/
+frontend/coverage/
+
+# Local working notes - not part of the submitted repo
+PROJECT_CHECKLIST.md
+
+# Local test data (CSV seed files) - not part of the submitted repo
+*.csv
